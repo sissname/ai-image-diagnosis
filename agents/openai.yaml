@@ -1,0 +1,4 @@
+interface:
+  display_name: "这图哪里不对劲？"
+  short_description: "多角色会诊 AI 图为什么廉价、跑偏或不好用"
+  default_prompt: "Use $ai-image-diagnosis to diagnose why this AI image feels off, choose the repair path, and generate text-to-image or image-to-image repair instructions."
